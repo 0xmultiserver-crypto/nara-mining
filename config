@@ -1,0 +1,11 @@
+# NARA Mining Configuration - WALLET PATHS
+# Edit ini kalo mau ganti wallet paths
+
+# CLI Path
+CLI=/home/ubuntu/node_modules/.bin/naracli
+
+# Log Path
+LOG=/home/ubuntu/nara_pro.log
+
+# SINGLE WALLET PATH
+W1=/home/ubuntu/.config/nara/id.json
