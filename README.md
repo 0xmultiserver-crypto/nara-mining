@@ -20,7 +20,7 @@ Isi 3 baris ini dengan data lo sendiri:
 
 | Variable | Apa itu | Contoh/Format |
 |----------|---------|---------------|
-| `FWK` | API key Fireworks AI | `fw_VxqMXks4bq6fuThpjJB3zm` |
+| `FWK` | API key Fireworks AI | `fw_xxxxxxxxxxxxxxxxxxxxxxxxx` |
 | `MODEL` | Model AI yang dipake | `accounts/fireworks/models/kimi-k2p5` |
 | `URL` | Endpoint API Fireworks | `https://api.fireworks.ai/inference/v1/completions` |
 
